@@ -20,8 +20,6 @@ st.set_page_config(
 
 MODEL_PATH = os.path.join(
     os.path.dirname(__file__),
-    "..",
-    "models",
     "fraud_detection_model.pkl"
 )
 
