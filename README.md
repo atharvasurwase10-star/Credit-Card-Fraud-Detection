@@ -51,18 +51,14 @@ The following algorithms were explored:
 - Downloadable prediction results.
 
 ## Project Structure
-```text
-PR-1/
-├── app/
-│   └── app.py
-├── dataset/
-│   └── creditcard.csv
-├── models/
-│   └── fraud_detection_model.pkl
-├── notebooks/
-│   └── fraud_detection.ipynb
+Credit-Card-Fraud-Detection/
+│
+├── app.py
+├── fraud_detect.ipynb
+├── fraud_detection_model.pkl
 ├── feature_importance.csv
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
@@ -70,12 +66,12 @@ PR-1/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/atharvasurwase10-star/Credit-Card-Fraud-Detection
+git clone https://github.com/atharvasurwase10-star/Credit-Card-Fraud-Detection.git
 ```
 
 2. Navigate to the project folder:
 ```bash
-cd PR-1
+cd Credit-Card-Fraud-Detection
 ```
 
 3. Install dependencies:
@@ -92,6 +88,11 @@ streamlit run app/app.py
 The project uses the Credit Card Fraud Detection dataset from Kaggle.
 
 Dataset: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+- Place creditcard.csv in the root project directory to run the Jupyter notebook.
+- The dataset is not required to launch the Streamlit application
+
+## Model Limitation
+The model achieved 93.24% precision and 72.63% recall. Evaluation results are provisional because the test set was reused during model development.
 
 ## Future Improvements
 - Improve fraud recall while maintaining high precision.
