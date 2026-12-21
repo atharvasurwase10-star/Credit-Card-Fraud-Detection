@@ -30,6 +30,11 @@ The following algorithms were explored:
 
 **Final Model:** Tuned Random Forest Classifier.
 
+## Live Model Demonstration
+## 🚀 Live Demo
+
+[Launch SENTINEL Fraud Detection Dashboard](https://credit-card-fraud-detection-gamagbehkm4segiiv7wsdc.streamlit.app/)
+
 ## Model Performance
 
 | Metric | Score |
