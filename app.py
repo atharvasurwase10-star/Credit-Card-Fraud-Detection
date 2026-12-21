@@ -807,10 +807,9 @@ elif page == "📈  Model Insights":
     st.markdown("### Feature Importance")
 
     importance_path = os.path.join(
-        os.path.dirname(__file__),
-        "..",
-        "feature_importance.csv"
-    )
+    os.path.dirname(__file__),
+    "feature_importance.csv"
+)
 
     if os.path.exists(importance_path):
 
