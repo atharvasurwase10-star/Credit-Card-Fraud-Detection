@@ -70,7 +70,7 @@ PR-1/
 
 1. Clone the repository:
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/atharvasurwase10-star/Credit-Card-Fraud-Detection
 ```
 
 2. Navigate to the project folder:
